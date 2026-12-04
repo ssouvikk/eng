@@ -9,5 +9,5 @@ Each word covers:
 - **Common Usage:** Phrases, collocations, and example sentences.
 - **Memory Hooks & Word Families:** Techniques for retention and related words.
 
-**Learning Flow:** Components → Literal Meaning → Semantic Evolution → Modern Meaning → Practical Usage.
+**Learning Flow:** Components → Literal Meaning → Semantic Evolution → Modern Meaning(s) → Practical Usage.
 
